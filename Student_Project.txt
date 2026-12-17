@@ -9,3 +9,4 @@ What I learned:
 
 GitHub can be used to store and share project files.
 
+Version control helps us track changes made to a project.
